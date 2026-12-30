@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php article.php
 
 $params = http_build_query([
-    'query' => 'https://www.globest.com',
+    'query' => 'https://www.globest.com/2026/12/23/jim-costello-says-the-era-of-falling-cap-rates-is-over/',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/globest/article?' . $params);

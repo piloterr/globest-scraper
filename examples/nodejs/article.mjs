@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.globest.com",
+  "query": "https://www.globest.com/2026/12/23/jim-costello-says-the-era-of-falling-cap-rates-is-over/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/globest/article?${params}`, {

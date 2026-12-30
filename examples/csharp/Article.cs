@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.globest.com");
+    "query=" + Uri.EscapeDataString("https://www.globest.com/2026/12/23/jim-costello-says-the-era-of-falling-cap-rates-is-over/");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/globest/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

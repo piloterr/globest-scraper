@@ -14,7 +14,7 @@ public class ArticleExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://www.globest.com");
+        String query = "query=" + enc("https://www.globest.com/2026/12/23/jim-costello-says-the-era-of-falling-cap-rates-is-over/");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/globest/article?" + query))
